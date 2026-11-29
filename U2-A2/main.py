@@ -113,14 +113,17 @@ def prueba_delimitadores():
               agrupacion[1].closes_grouping(agrupacion[0])
               and not agrupacion[5].closes_grouping(agrupacion[2]))
 
-    probar_tipos("3.14 es un solo NUMERO decimal", "3.14", [T.NUMERO])
-    probar_tipos("'x.' es ID + punto (no decimal)", "x.", [T.ID, T.PUNTO])
-    verificar("symbol_category() en los 10 símbolos",
-              [t.symbol_category() for t in agrupacion]
-              == ["agrupacion_apertura", "agrupacion_cierre",
-                  "agrupacion_apertura", "agrupacion_cierre",
-                  "agrupacion_apertura", "agrupacion_cierre"]
-              and escanear(",")[0].symbol_category() == "delimitador")
+    delimitadores = escanear(", . ; :")
+    verificar("is_delimiter() en , . ; :",
+              all(t.is_delimiter() for t in delimitadores))
+    verificar("Ningún delimitador se confunde con agrupación",
+              not any(t.is_grouping() for t in delimitadores))
+
+    probar_tipos("'.' decimal vs '.' delimitador", "3.14 x.",
+                 [T.NUMERO, T.ID, T.PUNTO])
+    probar_tipos("Lista con agrupación", "[1, 2, 3];",
+                 [T.CORCHETE_IZQ, T.NUMERO, T.COMA, T.NUMERO, T.COMA,
+                  T.NUMERO, T.CORCHETE_DER, T.PUNTO_COMA])
 
 
 def prueba_palabras_cierre():
@@ -154,20 +157,20 @@ velocidad 5
 color_lapiz rojo
 lados = 4
 para i = 1 : lados
-avanzar 100
-girar 90
+    avanzar 100
+    girar 90
 fin_para
 contador = 0
 mientras contador < 3 y !terminado
-si contador % 2 == 0 entonces
-avanzar 10.5
-sino
-retroceder (contador * 2)
-fin_si
-contador = contador + 1
+    si contador % 2 == 0 entonces
+        avanzar 10.5
+    sino
+        retroceder (contador * 2)
+    fin_si
+    contador = contador + 1
 fin_mientras
 repetir
-girar 45
+    girar 45
 fin_repetir
 escribir "Listo", norte
 """
