@@ -1,0 +1,6 @@
+# Error: identificadores que empiezan con un digito
+red 2do_piso {
+    crear router 1R ip "10.0.0.1"
+    crear switch 24puertos ip "10.0.0.2"
+    conectar 1R 24puertos ancho_de_banda 100mbps
+}

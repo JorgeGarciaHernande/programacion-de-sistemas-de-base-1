@@ -1,0 +1,6 @@
+# Error: cadenas sin comilla de cierre
+red cadenas {
+    crear router R1 ip "10.0.0.1
+    crear wifi AP1 ssid "Red Invitados" password "sin_cierre
+    crear switch SW1 nombre "Switch central"
+}

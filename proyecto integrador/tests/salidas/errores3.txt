@@ -1,0 +1,42 @@
+Entrada: tests/invalid/errores3.topo
+
+Token List:
+1: (KEYWORD, "red")
+2: (IDENTIFIER, "sucursal")
+3: (DELIMITER, "{")
+4: (KEYWORD, "crear")
+5: (KEYWORD, "router")
+6: (KEYWORD, "ip")
+7: (STRING, "10.0.0.1")
+8: (KEYWORD, "crear")
+9: (KEYWORD, "switch")
+10: (KEYWORD, "ip")
+11: (STRING, "10.0.0.2")
+12: (KEYWORD, "crear")
+13: (KEYWORD, "wifi")
+14: (KEYWORD, "ssid")
+15: (STRING, "Sucursal")
+16: (KEYWORD, "password")
+17: (STRING, "123")
+18: (KEYWORD, "crear")
+19: (KEYWORD, "dispositivo")
+20: (KEYWORD, "ip")
+21: (STRING, "10.0.0.10")
+22: (KEYWORD, "crear")
+23: (KEYWORD, "dispositivo")
+24: (KEYWORD, "ip")
+25: (STRING, "10.0.0.11")
+26: (KEYWORD, "conectar")
+27: (KEYWORD, "ancho_de_banda")
+28: (NUMBER_INT, "1")
+29: (KEYWORD, "gbps")
+30: (DELIMITER, "}")
+
+Error List:
+Line 3, Column 18: Identificador inválido '@R1': el carácter '@' no está permitido en identificadores.
+Line 4, Column 18: Identificador inválido 'SW$1': el carácter '$' no está permitido en identificadores.
+Line 5, Column 16: Identificador inválido 'AP_Año': el carácter 'ñ' no está permitido en identificadores.
+Line 6, Column 23: Identificador inválido '_pc1': un identificador debe empezar con una letra.
+Line 7, Column 23: Identificador inválido 'pc.recepcion': el carácter '.' no está permitido en identificadores.
+Line 8, Column 14: Identificador inválido '@R1': el carácter '@' no está permitido en identificadores.
+Line 8, Column 18: Identificador inválido 'SW$1': el carácter '$' no está permitido en identificadores.

@@ -1,0 +1,13 @@
+# TopoRed no distingue mayusculas de minusculas
+RED Laboratorio_C {
+    CREAR Router R1 IP "10.10.0.1"
+    Crear SWITCH sw_piso1 ip "10.10.0.2"
+    crear switch SW_Piso2 ip "10.10.0.3"
+
+    conectar r1 SW_PISO1 ancho_de_banda 10 GBPS
+    conectar R1 sw_piso2 ancho_de_banda (10 - 2.5) gbps
+    MODIFICAR sw_piso2 nombre "Switch segundo piso"
+
+    mostrar dispositivos donde ((ancho_de_banda > 5 gbps) y no (tipo == "switch")) o (nombre != "R1")
+    mostrar dispositivos donde ancho_de_banda <= 7.5 gbps
+}

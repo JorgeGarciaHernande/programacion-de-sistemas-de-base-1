@@ -1,0 +1,39 @@
+Entrada: tests/invalid/errores6.topo
+
+Token List:
+1: (KEYWORD, "red")
+2: (IDENTIFIER, "operadores")
+3: (DELIMITER, "{")
+4: (KEYWORD, "crear")
+5: (KEYWORD, "router")
+6: (IDENTIFIER, "R1")
+7: (KEYWORD, "ip")
+8: (STRING, "10.0.0.1")
+9: (KEYWORD, "tipo")
+10: (STRING, "borde")
+11: (KEYWORD, "mostrar")
+12: (KEYWORD, "dispositivos")
+13: (KEYWORD, "donde")
+14: (KEYWORD, "tipo")
+15: (STRING, "borde")
+16: (KEYWORD, "mostrar")
+17: (KEYWORD, "dispositivos")
+18: (KEYWORD, "donde")
+19: (DELIMITER, "(")
+20: (KEYWORD, "ancho_de_banda")
+21: (OPERATOR, ">")
+22: (NUMBER_INT, "100")
+23: (KEYWORD, "mbps")
+24: (DELIMITER, ")")
+25: (KEYWORD, "mostrar")
+26: (KEYWORD, "dispositivos")
+27: (KEYWORD, "donde")
+28: (KEYWORD, "nombre")
+29: (STRING, "R1")
+30: (DELIMITER, "}")
+
+Error List:
+Line 4, Column 37: Operador inválido '=': TopoRed no tiene el operador '=', ¿quisiste decir '=='?
+Line 5, Column 32: Operador inválido '!': TopoRed no tiene el operador '!', ¿quisiste decir '!='?
+Line 6, Column 39: Operador inválido '=': TopoRed no tiene el operador '=', ¿quisiste decir '=='?
+Line 6, Column 40: Operador inválido '!': TopoRed no tiene el operador '!', ¿quisiste decir '!='?

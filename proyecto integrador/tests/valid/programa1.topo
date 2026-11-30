@@ -1,0 +1,19 @@
+# Topologia del Campus Norte escrita en TopoRed
+red campus_norte {
+    crear modem M1 ip "10.0.0.254" nombre "Modem ISP"
+    crear router R1 ip "10.0.0.1"
+    crear switch SW1 ip "10.0.0.2"
+    crear wifi AP1 ssid "FIT_Alumnos" password "uat2026"
+    crear dispositivo PC1 ip "10.0.0.10" tipo "pc"
+    crear dispositivo servidor_web ip "10.0.0.20" tipo "servidor"
+
+    conectar M1 R1 ancho_de_banda (500 + 500) mbps
+    conectar r1 sw1 ancho_de_banda 1 gbps
+    conectar SW1 AP1 ancho_de_banda 300 mbps
+    conectar SW1 PC1 ancho_de_banda ((1000 / 4) * 2) mbps
+    conectar SW1 servidor_web ancho_de_banda 1.5 gbps
+
+    modificar AP1 ssid "FIT_Invitados"
+    eliminar PC1
+    mostrar dispositivos donde (ancho_de_banda >= 300 mbps y tipo != "pc") o no (nombre == "Modem ISP")
+}

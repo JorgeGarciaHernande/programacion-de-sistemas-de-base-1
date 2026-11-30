@@ -1,0 +1,8 @@
+# Error: simbolos desconocidos que no pertenecen a TopoRed
+red prueba_simbolos {
+    crear router R1 ip "10.0.0.1";
+    crear switch SW1 ip "10.0.0.2", nombre "Switch"
+    conectar R1 SW1 ancho_de_banda 100 mbps $
+    mostrar dispositivos donde ancho_de_banda >= 50 mbps & tipo == "switch"
+    [ eliminar SW1 ]
+}

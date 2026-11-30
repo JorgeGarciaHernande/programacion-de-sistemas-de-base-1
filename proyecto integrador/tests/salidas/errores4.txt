@@ -1,0 +1,42 @@
+Entrada: tests/invalid/errores4.topo
+
+Token List:
+1: (KEYWORD, "red")
+2: (IDENTIFIER, "numeros")
+3: (DELIMITER, "{")
+4: (KEYWORD, "crear")
+5: (KEYWORD, "router")
+6: (IDENTIFIER, "R1")
+7: (KEYWORD, "ip")
+8: (STRING, "10.0.0.1")
+9: (KEYWORD, "crear")
+10: (KEYWORD, "switch")
+11: (IDENTIFIER, "SW1")
+12: (KEYWORD, "ip")
+13: (STRING, "10.0.0.2")
+14: (KEYWORD, "conectar")
+15: (IDENTIFIER, "R1")
+16: (IDENTIFIER, "SW1")
+17: (KEYWORD, "ancho_de_banda")
+18: (KEYWORD, "gbps")
+19: (KEYWORD, "conectar")
+20: (IDENTIFIER, "SW1")
+21: (IDENTIFIER, "R1")
+22: (KEYWORD, "ancho_de_banda")
+23: (KEYWORD, "mbps")
+24: (KEYWORD, "conectar")
+25: (IDENTIFIER, "R1")
+26: (IDENTIFIER, "SW1")
+27: (KEYWORD, "ancho_de_banda")
+28: (KEYWORD, "gbps")
+29: (KEYWORD, "crear")
+30: (KEYWORD, "router")
+31: (IDENTIFIER, "R2")
+32: (KEYWORD, "ip")
+33: (DELIMITER, "}")
+
+Error List:
+Line 5, Column 36: Número mal formado '1.2.3': un número son dígitos, opcionalmente seguidos de '.' y más dígitos (por ejemplo 100 o 1.5).
+Line 6, Column 36: Número mal formado '100.': un número son dígitos, opcionalmente seguidos de '.' y más dígitos (por ejemplo 100 o 1.5).
+Line 7, Column 36: Número mal formado '.5': un número son dígitos, opcionalmente seguidos de '.' y más dígitos (por ejemplo 100 o 1.5).
+Line 8, Column 24: Número mal formado '10.0.0.3': las direcciones IP se escriben como cadena, por ejemplo "10.0.0.3".

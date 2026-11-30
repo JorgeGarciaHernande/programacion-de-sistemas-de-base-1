@@ -1,0 +1,26 @@
+Entrada: tests/invalid/errores5.topo
+
+Token List:
+1: (KEYWORD, "red")
+2: (IDENTIFIER, "cadenas")
+3: (DELIMITER, "{")
+4: (KEYWORD, "crear")
+5: (KEYWORD, "router")
+6: (IDENTIFIER, "R1")
+7: (KEYWORD, "ip")
+8: (KEYWORD, "crear")
+9: (KEYWORD, "wifi")
+10: (IDENTIFIER, "AP1")
+11: (KEYWORD, "ssid")
+12: (STRING, "Red Invitados")
+13: (KEYWORD, "password")
+14: (KEYWORD, "crear")
+15: (KEYWORD, "switch")
+16: (IDENTIFIER, "SW1")
+17: (KEYWORD, "nombre")
+18: (STRING, "Switch central")
+19: (DELIMITER, "}")
+
+Error List:
+Line 3, Column 24: Cadena sin cerrar '"10.0.0.1': falta la comilla de cierre (") antes del fin de línea.
+Line 4, Column 50: Cadena sin cerrar '"sin_cierre': falta la comilla de cierre (") antes del fin de línea.

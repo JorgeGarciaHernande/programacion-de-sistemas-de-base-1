@@ -1,0 +1,7 @@
+# Error: operadores que TopoRed no tiene (= y ! sueltos)
+red operadores {
+    crear router R1 ip "10.0.0.1" tipo "borde"
+    mostrar dispositivos donde tipo = "borde"
+    mostrar dispositivos donde ! (ancho_de_banda > 100 mbps)
+    mostrar dispositivos donde nombre =! "R1"
+}

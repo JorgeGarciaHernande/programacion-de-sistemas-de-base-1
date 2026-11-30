@@ -1,0 +1,45 @@
+Entrada: tests/invalid/errores1.topo
+
+Token List:
+1: (KEYWORD, "red")
+2: (IDENTIFIER, "prueba_simbolos")
+3: (DELIMITER, "{")
+4: (KEYWORD, "crear")
+5: (KEYWORD, "router")
+6: (IDENTIFIER, "R1")
+7: (KEYWORD, "ip")
+8: (STRING, "10.0.0.1")
+9: (KEYWORD, "crear")
+10: (KEYWORD, "switch")
+11: (IDENTIFIER, "SW1")
+12: (KEYWORD, "ip")
+13: (STRING, "10.0.0.2")
+14: (KEYWORD, "nombre")
+15: (STRING, "Switch")
+16: (KEYWORD, "conectar")
+17: (IDENTIFIER, "R1")
+18: (IDENTIFIER, "SW1")
+19: (KEYWORD, "ancho_de_banda")
+20: (NUMBER_INT, "100")
+21: (KEYWORD, "mbps")
+22: (KEYWORD, "mostrar")
+23: (KEYWORD, "dispositivos")
+24: (KEYWORD, "donde")
+25: (KEYWORD, "ancho_de_banda")
+26: (OPERATOR, ">=")
+27: (NUMBER_INT, "50")
+28: (KEYWORD, "mbps")
+29: (KEYWORD, "tipo")
+30: (OPERATOR, "==")
+31: (STRING, "switch")
+32: (KEYWORD, "eliminar")
+33: (IDENTIFIER, "SW1")
+34: (DELIMITER, "}")
+
+Error List:
+Line 3, Column 34: Símbolo desconocido ';' detectado.
+Line 4, Column 35: Símbolo desconocido ',' detectado.
+Line 5, Column 45: Símbolo desconocido '$' detectado.
+Line 6, Column 58: Símbolo desconocido '&' detectado.
+Line 7, Column 5: Símbolo desconocido '[' detectado.
+Line 7, Column 20: Símbolo desconocido ']' detectado.

@@ -1,0 +1,16 @@
+# Dos redes en el mismo archivo, sangria con tabuladores
+red oficina {
+	crear router RO ip "172.16.0.1"
+	crear switch SWO ip "172.16.0.2"
+	crear dispositivo Impresora ip "172.16.0.50" tipo "impresora"
+	conectar RO SWO ancho_de_banda (1000 / 2 + 250 * 2 - 0.5) mbps
+	conectar SWO Impresora ancho_de_banda 100 mbps
+	eliminar Impresora
+}
+
+red bodega {
+	crear wifi AP_Bodega ssid "Bodega" password "inventario2026"
+	crear dispositivo Escaner1 tipo "lector"
+	conectar AP_Bodega Escaner1 ancho_de_banda 54 mbps
+	mostrar dispositivos
+}

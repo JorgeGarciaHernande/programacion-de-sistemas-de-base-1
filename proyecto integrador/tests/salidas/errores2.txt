@@ -1,0 +1,24 @@
+Entrada: tests/invalid/errores2.topo
+
+Token List:
+1: (KEYWORD, "red")
+2: (DELIMITER, "{")
+3: (KEYWORD, "crear")
+4: (KEYWORD, "router")
+5: (KEYWORD, "ip")
+6: (STRING, "10.0.0.1")
+7: (KEYWORD, "crear")
+8: (KEYWORD, "switch")
+9: (KEYWORD, "ip")
+10: (STRING, "10.0.0.2")
+11: (KEYWORD, "conectar")
+12: (KEYWORD, "ancho_de_banda")
+13: (DELIMITER, "}")
+
+Error List:
+Line 2, Column 5: Identificador inválido '2do_piso': un identificador no puede empezar con un dígito.
+Line 3, Column 18: Identificador inválido '1R': un identificador no puede empezar con un dígito.
+Line 4, Column 18: Identificador inválido '24puertos': un identificador no puede empezar con un dígito.
+Line 5, Column 14: Identificador inválido '1R': un identificador no puede empezar con un dígito.
+Line 5, Column 17: Identificador inválido '24puertos': un identificador no puede empezar con un dígito.
+Line 5, Column 42: Identificador inválido '100mbps': un identificador no puede empezar con un dígito (¿quisiste decir '100 mbps', con espacio?).

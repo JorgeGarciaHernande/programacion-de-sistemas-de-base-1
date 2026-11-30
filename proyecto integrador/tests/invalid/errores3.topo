@@ -1,0 +1,9 @@
+# Error: identificadores con caracteres no permitidos
+red sucursal {
+    crear router @R1 ip "10.0.0.1"
+    crear switch SW$1 ip "10.0.0.2"
+    crear wifi AP_Año ssid "Sucursal" password "123"
+    crear dispositivo _pc1 ip "10.0.0.10"
+    crear dispositivo pc.recepcion ip "10.0.0.11"
+    conectar @R1 SW$1 ancho_de_banda 1 gbps
+}

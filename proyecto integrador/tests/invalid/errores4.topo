@@ -1,0 +1,9 @@
+# Error: numeros mal formados
+red numeros {
+    crear router R1 ip "10.0.0.1"
+    crear switch SW1 ip "10.0.0.2"
+    conectar R1 SW1 ancho_de_banda 1.2.3 gbps
+    conectar SW1 R1 ancho_de_banda 100. mbps
+    conectar R1 SW1 ancho_de_banda .5 gbps
+    crear router R2 ip 10.0.0.3
+}

@@ -1,0 +1,13 @@
+# Red domestica: modem del proveedor, router, punto de acceso y equipos
+red casa {
+    crear modem ISP1 ip "192.168.1.254" nombre "Modem del proveedor"
+    crear router RouterSala ip "192.168.1.1"
+    crear wifi WifiCasa ssid "Casa_5GHz" password "clave#segura"   # el # dentro de la cadena no es comentario
+    crear dispositivo Laptop1 ip "192.168.1.20" tipo "laptop"
+    crear dispositivo Tele_Sala ip "192.168.1.30" tipo "smart_tv"
+
+    conectar ISP1 RouterSala ancho_de_banda 200 mbps
+    conectar RouterSala WifiCasa ancho_de_banda 866.7 mbps
+    conectar WifiCasa Laptop1 ancho_de_banda 433.3 mbps
+    conectar WifiCasa Tele_Sala ancho_de_banda (512 * 100) kbps
+}
