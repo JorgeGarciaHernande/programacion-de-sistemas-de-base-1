@@ -7,7 +7,7 @@ TopoRed es un lenguaje de dominio específico para describir **topologías de re
 - **Materia:** Programación de Sistemas de Base I
 - **Institución:** Universidad Autónoma de Tamaulipas — Facultad de Ingeniería Tampico
 - **Carrera:** Ingeniería en Sistemas Computacionales
-- **Semestre:** 8.° semestre, grupo N (agosto–diciembre 2026)
+- **Semestre:** 8.° semestre, grupo K (agosto–diciembre 2026)
 - **Profesor:** Dante Adolfo Muñoz Quintero
 
 ## Integrantes del Equipo
